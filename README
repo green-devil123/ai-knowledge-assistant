@@ -1,0 +1,21 @@
+Purpose:
+
+User uploads documents → system understands them → user asks questions → AI answers using document knowledge
+
+
+Architecture:
+
+Documents → Chunking → Embeddings → Vector DB
+                                   ↓
+User Query → Embedding → Similarity Search → Gemini LLM → Answer
+
+Description: 
+
+AI Knowledge Assistant (RAG-based System)
+Node.js, LangChain, Gemini API, Vector DB, MongoDB
+
+Built a Retrieval-Augmented Generation system enabling natural language querying over enterprise documents.
+Implemented embeddings and semantic search using vector databases.
+Designed LangChain pipelines for ingestion, chunking, retrieval, and response generation.
+Applied prompt engineering and context compression to control hallucinations and optimize token usage.
+Integrated multi-agent workflow for requirement analysis, UX generation, development, testing, and deployment automation.

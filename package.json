@@ -1,0 +1,26 @@
+{
+  "name": "ai-knowledge-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --watch src --ext js,json --exec node src/server.js",
+    "dev:debug": "nodemon --watch src --ext js,json --exec \"node --inspect-brk=9229 src/server.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/google-genai": "^2.1.26",
+    "chromadb": "^3.4.0",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "langchain": "^1.2.39",
+    "multer": "^2.1.1",
+    "nodemon": "^3.1.14",
+    "pdf-parse": "^2.4.5"
+  }
+}

@@ -1,0 +1,48 @@
+# Node
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Uploads and persisted data
+uploads/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary
+tmp/
+.cache/
+
+# Misc
+*.tgz
+
+# lock files (optional)
+# package-lock.json
+# yarn.lock
